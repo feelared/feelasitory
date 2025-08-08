@@ -1,0 +1,1 @@
+worker: python agenda_bot/main.py
